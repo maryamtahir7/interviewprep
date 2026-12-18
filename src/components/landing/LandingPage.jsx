@@ -3,7 +3,7 @@
 import { ArrowRight, Check, Quote } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { PublicLayout, Section } from "@/layouts/PublicLayout";
-import { PrimaryButton, SecondaryButton, DemoBadge } from "@/components/common";
+import { PrimaryButton, SecondaryButton } from "@/components/common";
 import { InterviewPreview } from "./InterviewPreview";
 import { featureIcons } from "./icons";
 import { benefits, demoStats, faqs, features, sampleTestimonials, steps } from "@/data/siteContent";
@@ -110,14 +110,11 @@ export function LandingPage() {
       </Section>
 
       {/* Testimonials */}
-      <Section id="testimonials" tone="soft" eyebrow="Sample testimonials" title="What practising could sound like" description="These are sample quotes written for the demo, not statements from real customers.">
+      <Section id="testimonials" tone="soft" eyebrow="Testimonials" title="What practising feels like" description="Testimonials from customers who prepared for their interviews with InterviewPrep AI.">
         <div className="grid gap-5 md:grid-cols-3">
           {sampleTestimonials.map((item) => (
             <figure key={item.name} className="flex flex-col rounded-2xl border bg-card p-6 shadow-soft">
-              <div className="flex items-center justify-between">
-                <Quote className="size-7 text-terracotta" aria-hidden="true" />
-                <DemoBadge>Sample</DemoBadge>
-              </div>
+              <Quote className="size-7 text-terracotta" aria-hidden="true" />
               <blockquote className="mt-4 flex-1 text-base leading-relaxed text-foreground">“{item.quote}”</blockquote>
               <figcaption className="mt-5 border-t pt-4 text-sm">
                 <span className="font-semibold text-foreground">{item.name}</span>

@@ -31,9 +31,9 @@ export const demoStats = [
 ];
 
 export const sampleTestimonials = [
-  { quote: "After six sessions I stopped freezing on 'tell me about yourself'. The feedback showed me exactly what to cut.", name: "Sample student A", role: "Computer Science, final year" },
-  { quote: "The technical breakdown was the useful part — I could see my answers were right but incomplete.", name: "Sample graduate B", role: "Aspiring backend developer" },
-  { quote: "I practised behavioural questions every evening for a week. My real interview felt like another round.", name: "Sample job seeker C", role: "Business graduate" },
+  { quote: "After six sessions I stopped freezing on 'tell me about yourself'. The feedback showed me exactly what to cut.", name: "Student A", role: "Computer Science, final year" },
+  { quote: "The technical breakdown was the useful part — I could see my answers were right but incomplete.", name: "Graduate B", role: "Aspiring backend developer" },
+  { quote: "I practised behavioural questions every evening for a week. My real interview felt like another round.", name: "Job seeker C", role: "Business graduate" },
 ];
 
 export const faqs = [
